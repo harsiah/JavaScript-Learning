@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        //array method flat//
+        const numbers = [1, 2, 3, [4, 5], 6];
+        const result = numbers.flat();
+        console.log(result);
+
+        const products = [["laptop", "phone", "tablet"], ["mouse", "keyboard"]];
+        const resultProducts = products.flat();
+        console.log(resultProducts);
+
+        //array method flatmap//
+        const numbers1 = [1, 2, 3];
+        const result1 = numbers1.flatMap(number => {
+            return [number, number * 2];
+        });
+        console.log(result1);
+
+        const products2 = [ 
+            {nama: "laptop",
+                tags : ["Electromic", "computer"] 
+            },
+
+            {
+            nama: "mouse",
+            tags: ["Electronic", "aksesoris"]
+            }
+        ];
+        const tags = products2.map(product => 
+            {
+                return product.tags;
+            }
+        );
+        console.log(tags);
+
+        //array method flatMap//
+        const products1 = [ 
+            {nama: "laptop",
+                tags1 : ["Electromic", "computer"] 
+            },
+
+            {
+            nama: "mouse",
+            tags1: ["Electronic", "aksesoris"]
+            }
+        ];
+        const tags1 = products1.flatMap(product => 
+            {
+                return product.tags1;
+            }
+        );
+        console.log(tags1);
+
+        //array method advanced array.from()//
+        const word = "laptop";
+        const letters = Array.from(word);
+        console.log(letters);
+
+        //contoh lain array.form//
+        const numbers3 = Array.from(
+            { length: 5},
+            (_, index) => index + 1
+        );
+        console.log(numbers3);
+
+        //contoh lain jika Array.form digabung di DOM//
+        
+        const items = document.querySelectorAll("li");
+        const itemsArray = Array.from(items);
+        console.log(itemsArray);
+
+        //contoh Array.isArray //
+        const products4 = ["laptop", "mouse", "keyborad"];
+        console.log(Array.isArray(products4));
+
+        //contoh lain//
+
+        const data = ["laptop", "mouse"];
+        if (Array.isArray(data)) {
+            console.log("data adalah array");
+        }
+
+        //contoh lain //
+
+        const data1 = {
+            nama: "laptop",
+            price: 9000
+        };
+        console.log(Array.isArray(data));
+
+        //array.of()//
+        const products5 = Array.of("laptop", "mouse", "keyboard");
+        console.log(products5);
+
+        //fill ()//
+
+        const numbers4 = [1, 3, 4, 6, 8];
+        numbers4.fill(0);
+        console.log(numbers4);
+
+        //fill () menentukan posis//
+        const numbers5 = [1, 2, 3, 4, 5]
+        numbers5.fill(0, 2);
+        console.log(numbers5);
+
+        //fill () bisa menentukan start dan end//
+        const numbers6 = [1, 2, 3, 4, 5 ];
+        numbers6.fill(100, 2, 4)
+        console.log(numbers6);
+
+        //COPYWITHIN()//
+        const numbers7 = [1, 2, 3, 4, 5];
+        numbers7.copyWithin(0, 3);
+        console.log(numbers7);
+
+        //KEYS()//
+        const products6 = ["laptop", "mouse", "keyboard"];
+        const keys = products6.keys();
+        console.log(keys);
+
+        //VALUES()//
+        const products7 = ["laptop", "mouse", "keyboard"];
+        const values = products7.values();
+        console.log(values);
+
+        //ENTRIES()//
+        const products8 = ["laptop", "mouse", "keyboard"];
+        for (const [index, product] of products8.entries()) {
+            console.log(index, product);
+        }
+
+
+
+
+
+
+
+    </script>
+
+</body>
+</html>
+
+

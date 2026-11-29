@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object lanjutan</title>
+</head>
+<body>
+    <script>
+        //OBJECT DESTRUCTURING//
+        const user = {
+            name: "Dinda",
+            age: 25,
+            city: "Bali",
+        };
+        const { name, age, city } = user;
+        console.log(name);
+        console.log(age);
+        console.log(city);
+
+        const products = {
+            name: "Laptop",
+            price: 1000000,
+            category: "Electronics",
+            stock: 10,
+        };
+        const { name: productName, price, category, stock } = products;
+        console.log(productName);
+        console.log(price);
+        console.log(category);
+        console.log(stock);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object  advanced</title>
+</head>
+<body>
+    <script>
+        //OBJECT KEYS//
+        const user = {
+            name: "Dinda",
+            age: 25,
+            city: "Bali",
+        };
+        const keys = Object.keys(user);
+        console.log(keys);
+
+        //OBJECT.KEYS()//
+        const products = {
+            name: "Laptop",
+            price: 1000000,
+            category: "Electronics",
+            stock: 10,
+        };
+        const productKeys = Object.keys(products);
+        console.log(productKeys);
+        console.log(productKeys.length);
+
+        //OBJECT.VALUES()//
+        const user1 = {
+            name: "Dinda",
+            age: 25,
+            city: "Bali",
+        };
+        const values = Object.values(user1);
+        console.log(values);
+
+        //OBJECT.ENTRIES()//
+        const user2 = {
+            name: "Dinda",
+            age: 25,
+            city: "Bali",
+        };
+        const entries = Object.entries(user2);
+        console.log(entries);
+
+        const buy = {
+            name: "Laptop",
+            price: 1000000,
+            category: "Electronics",
+            stock: 10,
+        }
+        for (const [key, value] of Object.entries(buy)) {
+            console.log(key + ": " + value);
+        }
+    </script>
+</body>
+</html>
